@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Control Group | Joshua Michael Boraz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --panel: rgba(255,255,255,.70);
+      --maxw: 540px; /* narrower panels */
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Montserrat", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: #000;
+      text-align: center;
+      background: url("images/hallway.png") center center / cover fixed no-repeat;
+    }
+
+    /* Standalone hero sections (front + back covers) */
+    .standalone-hero {
+      display: flex;
+      justify-content: center;
+      margin: 27vh auto 80px; /* Position front cover into hallway intersection */
+    }
+    .standalone-hero img {
+      max-width: 420px;
+      width: 100%;
+      height: auto;
+    }
+
+    /* About the Author */
+    #author {
+      margin: 80px auto;
+      max-width: var(--maxw);
+      text-align: center;
+    }
+    #author img {
+      max-width: 260px;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .author-box {
+      background: var(--panel);
+      border-radius: 12px;
+      padding: 36px; /* taller box */
+      line-height: 1.6;
+    }
+
+    /* Contact */
+    #contact {
+      margin: 80px auto;
+      max-width: var(--maxw);
+      text-align: center;
+    }
+    #contact .author-box h2 {
+      margin-top: 0;
+    }
+
+    /* Footer */
+    footer {
+      margin: 36px auto;
+      padding: 36px; /* taller box */
+      max-width: var(--maxw);
+      background: var(--panel);
+      border-radius: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero (Front Cover) -->
+  <div class="standalone-hero">
+    <img src="images/bookcoverhallway.png" alt="Control Group Front Cover">
+  </div>
+
+  <!-- About the Author -->
+  <section id="author">
+    <img src="images/author.png" alt="Joshua Michael Boraz">
+    <div class="author-box">
+      <p><strong>Joshua Michael Boraz</strong> lives in Washington, DC, where he has worked in medical documentation review since 2008. A devoted husband and father, he spends his free time writing, cycling, sailing, and playing sports with his son. <em>Control Group</em> is his debut novel, a dystopian literary thriller that reflects his passion for layered storytelling. He also writes as a champion for anyone who has ever doubted themselves—especially those who are neurodivergent or living with ADHD.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="author-box">
+      <h2>Connect</h2>
+      <p><a href="mailto:JBFortis@gmail.com">JBFortis@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/joshua-boraz-a46b35b0/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Joshua Michael Boraz. All rights reserved.</p>
+  </footer>
+
+  <!-- Back Cover -->
+  <div class="standalone-hero">
+    <img src="images/backcover.png" alt="Control Group Back Cover">
+  </div>
+
+</body>
+</html>
